@@ -20,8 +20,10 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Check project files
+        run: |
+          ls -la
+          find . -maxdepth 3 \( -name gradlew -o -name settings.gradle -o -name settings.gradle.kts \)
 
       - name: Build APK
         run: |
