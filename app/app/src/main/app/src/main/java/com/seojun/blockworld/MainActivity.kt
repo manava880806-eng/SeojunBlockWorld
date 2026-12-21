@@ -21,7 +21,8 @@ class MainActivity : Activity() {
 
         webView.webViewClient = WebViewClient()
         webView.webChromeClient = WebChromeClient()
-        webView.loadUrl("https://Seojun.pythonanywhere.com")
+
+        webView.loadUrl("https://seojun.pythonanywhere.com")
     }
 
     @Deprecated("Deprecated in Java")
